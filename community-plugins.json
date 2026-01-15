@@ -18982,5 +18982,12 @@
     "author": "mnaoumov",
     "description": "Adds edit link alias command.",
     "repo": "mnaoumov/obsidian-edit-link-alias"
+  },
+  {
+    "id": "task-planner",
+    "name": "Task Planner",
+    "author": "Selfish",
+    "description": "Obsidian task management and planner with drag-and-drop task planning, Today focus, backlog, overdue, and weekly time horizons.",
+    "repo": "selfish/obsidian-task-planner"
   }
 ]
